@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Świnki morskie - moje hobby</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8f0;
+            margin: 0;
+        }
+
+        header {
+            background-color: #6b8e23;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #556b2f;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2f4f4f;
+        }
+
+        .gallery {
+            text-align: center;
+        }
+
+        .gallery img {
+            width: 250px;
+            margin: 10px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #6b8e23;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐹 Świnki morskie - moje hobby</h1>
+    <p>Urocze zwierzaki, które kocham</p>
+</header>
+
+<nav>
+    <a href="#">Start</a>
+    <a href="#">O świnkach</a>
+    <a href="#">Jedzenie</a>
+    <a href="#">Galeria</a>
+</nav>
+
+<section>
+    <h2>Kim są świnki morskie?</h2>
+    <p>
+        Świnki morskie to małe gryzonie z Ameryki Południowej.
+        Są bardzo przyjazne i lubią kontakt z ludźmi.
+    </p>
+</section>
+
+<section>
+    <h2>Co jedzą?</h2>
+    <ul>
+        <li>Siano (najważniejsze)</li>
+        <li>Warzywa (marchewka, papryka, ogórek)</li>
+        <li>Karma dla świnek</li>
+        <li>Świeża woda</li>
+    </ul>
+</section>
+
+<section class="gallery">
+    <h2>Galeria 🐹</h2>
+    <p>Moje ulubione świnki morskie:</p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Guinea_Pig_%28Cavia_porcellus%29.jpg">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Guinea_pig_eating.jpg">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Cavia_porcellus_-_side_view.jpg">
+
+</section>
+
+<section>
+    <h2>Dlaczego warto mieć świnkę?</h2>
+    <p>
+        Są urocze, wydają śmieszne dźwięki i są świetnymi towarzyszami.
+        To idealne zwierzątko domowe!
+    </p>
+</section>
+
+<footer>
+    <p>Strona stworzona przeze mnie 💻</p>
+</footer>
+
+</body>
+</html>
